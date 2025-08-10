@@ -1,0 +1,36 @@
+.expense {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  height: 150px;
+  background-color: #9b9b9b;
+  border-radius: 10px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.2);
+  padding: 16px;
+}
+
+.textWrapper {
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.label {
+  font-family: 'Ubuntu', sans-serif;
+  font-size: 30px;
+  font-weight: 400;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.actionBtn {
+  padding: 8px 16px;
+  font-size: 14px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}

@@ -1,0 +1,45 @@
+.input{
+    padding:10px;
+    border-radius: 10px;
+    margin-right: 10px;
+    border: none;
+    margin-bottom: 10px;
+}
+.category{
+    padding: 10px;
+    width: 180px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    color: grey;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+.date{
+    padding: 10px;
+    border: none;
+    width: 170px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+.addButton{
+    padding: 10px 50px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    outline: none;
+    background-color: #F4BB4A;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-right: 10px;
+}
+h3{
+  font-size: 20px;
+  font-weight: bolder;
+}
+.close{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #E3E3E3;
+}

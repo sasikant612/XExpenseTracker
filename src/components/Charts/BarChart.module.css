@@ -1,0 +1,15 @@
+.chart{
+    margin-top: 20px;
+    width: 100%;
+    height: 350px;
+    background-color: white;
+    border-radius: 20px;
+}
+.container{
+    width: 40%;
+}
+@media screen and (max-width: 768px) {
+    .container{
+        width: 100%;
+    }
+}

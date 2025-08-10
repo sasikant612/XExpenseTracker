@@ -1,0 +1,77 @@
+.container {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  gap: 15px;
+  padding: 20px;
+}
+
+.imageContainer {
+  font-size: 24px;
+  color: #555;
+}
+
+.entryContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.titleContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-weight: 600;
+  margin: 2px;
+  color: black;
+}
+
+.date {
+  font-size: 12px;
+  color: gray;
+  margin: 2px;
+}
+
+.buttonContainer {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.delete, .edit {
+    display: flex;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 30%;
+  height: 30px;
+  width: 30px;
+  text-align: center;
+  align-items: center;
+}
+.delete{
+    background-color: #FF3E3E;
+}
+.edit{
+    background-color: #F4BB4A;
+}
+.price{
+    color:#F4BB4A;
+    font-weight:bold;
+    margin-right:20px;
+    font-size: larger;
+}
+.line {
+  width: 95%;
+  height: 2px;
+  background-color: #9B9B9B;
+  margin: 0 auto;
+  border-radius: 1px;
+}

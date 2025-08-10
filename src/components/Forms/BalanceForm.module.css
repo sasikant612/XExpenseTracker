@@ -1,0 +1,26 @@
+.title{
+    font-weight: bold;
+    font-size: x-large;
+}
+.income{
+    padding:10px;
+    border-radius: 10px;
+    margin-right: 10px;
+    border: none;
+}
+.balanceBtn{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+    outline: none;
+    background-color: #F4BB4A;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-right: 10px;
+}
+.cancelBtn{
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    background-color: #E3E3E3;
+}
